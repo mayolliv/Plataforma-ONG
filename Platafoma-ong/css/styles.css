@@ -1,0 +1,5 @@
+/* estilo básico, mobile-first */
+:root{
+--max-width:1100px;
+--gap:1rem;
+font-family: system-ui, -apple-system, "Segoe UI"
